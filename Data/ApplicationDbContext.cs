@@ -13,7 +13,6 @@ namespace InmoPortal.Data
         public DbSet<Visita> Visitas { get; set; }
         public DbSet<Reserva> Reservas { get; set; }
 
-        // 👇 OnModelCreating debe ir DENTRO de la clase
         protected override void OnModelCreating(ModelBuilder builder)
         {
             base.OnModelCreating(builder);

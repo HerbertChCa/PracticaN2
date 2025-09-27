@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InmoPortal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d02f2a119dfbeadf23d83e2c37f50d4e50a97167")]
 [assembly: System.Reflection.AssemblyProductAttribute("InmoPortal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InmoPortal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -20,7 +20,7 @@ namespace InmoPortal.Models
         public DateTime FechaFin { get; set; }
 
         [Required]
-        public string Estado { get; set; } = "Solicitada"; // Solicitada, Confirmada, Cancelada
+        public string Estado { get; set; } = "Solicitada"; 
 
         public string? Notas { get; set; }
     }
